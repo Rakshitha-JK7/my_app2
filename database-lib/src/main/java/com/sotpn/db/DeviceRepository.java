@@ -2,7 +2,6 @@ package com.sotpn.db;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
-import java.sql.ResultSet;
 
 public class DeviceRepository {
 
