@@ -1,0 +1,12 @@
+rootProject.name = 'sotpn-integrated'
+
+include ':sync-server'
+project(':sync-server').projectDir = file('Hackathon project')
+
+include ':bluetooth-app'
+project(':bluetooth-app').projectDir = file('bluetooth_part')
+
+include ':tokens-logic'
+project(':tokens-logic').projectDir = file('tokens_yspart/peer-to-peer-offline-payment-transaction')
+
+include ':database-lib'
